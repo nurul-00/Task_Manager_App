@@ -1,16 +1,36 @@
-# task_managment_app
+# Task Manager App — Flutter
 
-A new Flutter project.
+A Flutter task-management project with a feature-oriented source layout and local persistence support.
+
+## Technology
+- Flutter and Dart
+- SharedPreferences for local key-value storage
+- image_picker for image selection
+- email_validator for email validation
+- intl for date and number formatting
+- flutter_svg for SVG assets
+
+## Project Structure
+- `lib/main.dart` — application entry point
+- `lib/app.dart` — application setup
+- `lib/data/` — data-layer code
+- `lib/ui/` — user-interface code
+- `lib/utils/` — shared helpers
+- `assets/images/` — image assets
 
 ## Getting Started
+```bash
+git clone https://github.com/nurul-00/Task_Manager_App.git
+cd Task_Manager_App
+flutter pub get
+flutter run
+```
 
-This project is a starting point for a Flutter application.
+## Quality Checks
+```bash
+flutter analyze
+flutter test
+```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Data Storage
+The dependency list includes SharedPreferences. Review the implementation to confirm which task and profile data are persisted and how they are cleared. No license is currently specified.
